@@ -53,7 +53,7 @@ BankingMIS/
 
 1. **Clone or Download** the project
 ```bash
-git clone <repository-url>
+git clone https://github.com/ManJoseph/C-_Console_BankMIS.git
 cd BankingMIS
 ```
 
